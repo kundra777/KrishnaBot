@@ -1,0 +1,13 @@
+{
+  "extraKnownMarketplaces": {
+    "makingchatbots-genesys-cloud-plugins": {
+      "source": {
+        "source": "github",
+        "repo": "MakingChatbots/genesys-cloud-plugins"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "genesys-cloud-architect@makingchatbots-genesys-cloud-plugins": true
+  }
+}
